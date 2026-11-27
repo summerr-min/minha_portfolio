@@ -5,15 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="반응형 웹 프로젝트를 소개하는 신입 웹 퍼블리셔 송민하의 포트폴리오입니다."
+      content="신입 웹 퍼블리셔 송민하의 포트폴리오입니다. 생성형 AI 이미지 실험, 인터랙션, 반응형 UI 퍼블리싱 작업을 소개합니다."
     />
-    <meta name="theme-color" content="#ff5c35" />
+    <meta name="theme-color" content="#f3f0fb" />
     <title>송민하 | 웹 퍼블리셔 포트폴리오</title>
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff5c35'/%3E%3Cpath d='M14 46V18h9l9 14 9-14h9v28h-9V31L32 44 23 31v15z' fill='%23181715'/%3E%3C/svg%3E"
-    />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -37,8 +33,8 @@
           <span></span>
         </button>
 
-        <nav class="site-nav" aria-label="주요 메뉴">
-          <ul class="nav-list" id="site-menu">
+        <nav class="site-nav" id="site-menu" aria-label="주요 메뉴">
+          <ul class="nav-list">
             <li><a href="#about">ABOUT</a></li>
             <li><a href="#work">WORK</a></li>
             <li><a href="#skills">SKILLS</a></li>
@@ -56,60 +52,51 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">JUNIOR WEB PUBLISHER · 2026</p>
+            <p class="eyebrow">JUNIOR WEB PUBLISHER · 송민하</p>
             <h1 id="hero-title">
-              코드를 적기 전,<br />
-              화면의 <em>이유</em>를 먼저 묻습니다.
+              화면을 만들고,<br />업무의 <em>효율</em>을 더하는<br />웹 퍼블리셔
             </h1>
             <p class="hero-description">
-              HTML, CSS, JavaScript와 생성형 AI 도구를 활용해 제작한 네 가지
-              웹 프로젝트를 소개합니다.
+              코드를 적기 전, 화면의 이유를 먼저 묻습니다. HTML·CSS·JavaScript로
+              반응형 웹 화면을 만들고, 생성형 AI 결과물을 웹 인터랙션으로
+              연결했습니다.
             </p>
             <div class="hero-actions">
-              <a class="button button--dark" href="#work">작업 둘러보기</a>
-              <a class="text-link" href="#about">소개 보기</a>
+              <a class="button button--dark" href="#project-comfy"
+                >대표 작업 보기</a
+              >
+              <a class="text-link" href="#work">전체 작업 4개</a>
             </div>
           </div>
 
-          <div class="hero-board" aria-label="포트폴리오 프로젝트 목록">
-            <p class="board-label">SELECTED WORKS</p>
-            <ol class="hero-project-list">
-              <li>
-                <a
-                  class="hero-project hero-project--comfy"
-                  href="#project-comfy"
-                >
-                  <span>01</span>
-                  <strong>COMFYUI × FITLUNA</strong>
-                  <small>AI IMAGE · WEB INTERACTION</small>
-                </a>
-              </li>
-              <li>
-                <a class="hero-project hero-project--fold" href="#project-fold">
-                  <span>02</span>
-                  <strong>FOLD</strong>
-                  <small>FUNDING PAGE</small>
-                </a>
-              </li>
-              <li>
-                <a
-                  class="hero-project hero-project--nonfiction"
-                  href="#project-nonfiction"
-                >
-                  <span>03</span>
-                  <strong>NONFICTION</strong>
-                  <small>UI PUBLISHING</small>
-                </a>
-              </li>
-              <li>
-                <a class="hero-project hero-project--cafe" href="#project-cafe">
-                  <span>04</span>
-                  <strong>ATELIER MOMENT</strong>
-                  <small>BRAND WEBSITE</small>
-                </a>
-              </li>
-            </ol>
-          </div>
+          <a
+            class="hero-feature"
+            href="#project-comfy"
+            aria-label="대표 작업: COMFYUI × FITLUNA 자세히 보기"
+          >
+            <span class="hero-feature__label">대표 작업</span>
+            <span class="hero-feature__img"
+              ><img
+                src="assets/comfyui.png"
+                alt="ComfyUI 결과물을 웹 기능으로 연결한 상품 페이지의 메인 화면"
+                width="1440"
+                height="900"
+                fetchpriority="high"
+                decoding="async"
+            /></span>
+            <span class="hero-feature__body">
+              <strong>COMFYUI × FITLUNA</strong>
+              <span class="hero-feature__description"
+                >ComfyUI로 상품 이미지 보정 과정을 실험하고, 마스크와 앞뒤 영역
+                정보를 웹 인터랙션으로 연결한 프로젝트</span
+              >
+              <span class="hero-feature__stats"
+                ><span><b>반복 실행</b>같은 조건으로 다시 실행</span
+                ><span><b>웹 연결</b>마스크 정보를 인터랙션에 적용</span></span
+              >
+              <span class="hero-feature__more">자세히 보기 →</span>
+            </span>
+          </a>
         </div>
       </section>
 
@@ -136,11 +123,11 @@
               신입 웹 퍼블리셔 송민하입니다.
             </p>
             <p>
-              HTML로 콘텐츠의 관계가 드러나는 구조를 만들고, CSS의 Grid·Flexbox와
-              미디어 쿼리로 다양한 화면에 대응합니다. JavaScript는 메뉴, 필터,
-              슬라이드, 테마 전환처럼 화면에 꼭 필요한 동작을 구현할 때 사용합니다.
-              보기 좋은 화면에 그치지 않고 시맨틱 마크업, 키보드 포커스, 상태
-              안내까지 함께 살피며 작업합니다.
+              HTML로 콘텐츠의 관계가 드러나는 구조를 만들고, CSS의
+              Grid·Flexbox와 미디어 쿼리로 다양한 화면에 대응합니다.
+              JavaScript는 메뉴, 필터, 슬라이드, 테마 전환처럼 화면에 꼭 필요한
+              동작을 구현할 때 사용합니다. 보기 좋은 화면에 그치지 않고 시맨틱
+              마크업, 키보드 포커스, 상태 안내까지 함께 살피며 작업합니다.
             </p>
 
             <dl class="about-stats">
@@ -157,360 +144,496 @@
         </div>
       </section>
 
-      <section class="work section" id="work" aria-label="포트폴리오 프로젝트">
+      <section class="work section" id="work" aria-labelledby="work-title">
         <div class="section-heading section-heading--work">
           <p class="section-number">02 / SELECTED WORK</p>
-          <p>
-            ComfyUI 이미지 활용 페이지, 펀딩 페이지, 쇼핑몰 UI, 카페 웹사이트를
-            제작했습니다.
-          </p>
+          <h2 class="sr-only" id="work-title">포트폴리오 프로젝트</h2>
         </div>
-
-        <article
-          class="project-card project-card--comfy"
-          id="project-comfy"
-        >
-          <a
-            class="project-visual"
-            href="https://summerr-min.github.io/comfyui_product_page/"
-            target="_blank"
-            rel="noopener"
-            aria-label="COMFYUI × FITLUNA 프로젝트 새 탭에서 보기"
-          >
-            <img
-              src="assets/comfyui.png"
-              alt="ComfyUI 결과물을 웹 기능으로 연결한 상품 페이지의 메인 화면"
-              width="1440"
-              height="900"
-              loading="lazy"
-              decoding="async"
-            />
-            <span class="visual-index">01</span>
-          </a>
-          <div class="project-info">
-            <p class="project-type">GENERATIVE AI · WEB INTERACTION</p>
-            <h3>COMFYUI ×<br />FITLUNA</h3>
-            <p class="project-description">
-              채팅형 AI로 상품 이미지를 수정할 때 포즈·상품 형태·글자가 함께
-              바뀌고, 요청마다 사용량이 차감되는 문제를 줄이기 위해 로컬
-              ComfyUI 작업 과정을 실험했습니다. 설정값만 바꿔 같은 조건으로 다시
-              실행하고, 마스크와 앞뒤 영역 정보를 웹 인터랙션으로 연결했습니다.
-            </p>
-            <div class="project-breakdown">
-              <section class="project-breakdown__group">
-                <p class="project-breakdown__label">PROJECT DIRECTION</p>
-                <h4>채팅형 AI에서 확인한 문제를 작업 기준으로 정리</h4>
-                <ul class="project-breakdown__list">
-                  <li>
-                    <strong>반복 수정의 일관성</strong>
-                    색상만 바꾸려 해도 포즈와 상품 형태가 달라지고, 선명하게 만드는
-                    과정에서 상품 글자가 바뀌는 사례를 비교했습니다.
-                  </li>
-                  <li>
-                    <strong>로컬 반복 실행</strong>
-                    요청 단위의 유료 사용량 차감 없이 이미지와 설정값을 바꿔 같은
-                    작업을 다시 실행하고, 사용한 조건을 기록했습니다.
-                  </li>
-                  <li>
-                    <strong>도구의 한계 구분</strong>
-                    ComfyUI도 뭉개진 글자를 정확히 복원하지 못해, 글자는 이미지에
-                    맡기지 않고 HTML로 처리했습니다.
-                  </li>
-                </ul>
-              </section>
-
-              <section
-                class="project-breakdown__group project-breakdown__group--ai"
+        <div class="cv-learn">
+          <h3 class="cv-subhead">이런 걸 할 수 있어요</h3>
+          <ul class="cv-learn__list">
+            <li>
+              <a href="#project-nonfiction"
+                ><span class="cv-learn__img"
+                  ><img
+                    src="assets/nonfiction.png"
+                    alt=""
+                    width="1440"
+                    height="900"
+                    loading="lazy" /></span
+                ><strong>화면 크기에 맞춘 퍼블리싱</strong
+                ><span>PC 4열 · 태블릿 3열 · 모바일 2열 상품 그리드</span></a
               >
-                <h4>ComfyUI 결과물을 실제 웹 기능으로 연결</h4>
-                <p class="project-breakdown__intro">
-                  무료 공개 템플릿에 이미지와 설정값을 적용해 필요한 결과물을 만들고,
-                  SVG·CSS·JavaScript로 상품 페이지 기능에 연결했습니다.
-                </p>
-                <ul class="project-breakdown__list">
-                  <li>
-                    <strong>이미지 영역 분리</strong>
-                    옷 영역 마스크와 사진의 앞뒤 영역 정보를 만들어 효과를 적용할 위치를
-                    구분했습니다.
-                  </li>
-                  <li>
-                    <strong>상품 페이지 인터랙션</strong>
-                    입체 배너, 컬러 옵션, 상품 이미지 전환, 라인아트 사이즈 비교
-                    기능을 구현했습니다.
-                  </li>
-                  <li>
-                    <strong>AI 활용 범위</strong>
-                    Gemini는 초기 이미지 제작, ComfyUI는 이미지 처리에 사용하고,
-                    대화형 AI는 입체 배너의 움직임, SVG 마스크·필터, 자동 미리보기와
-                    사이즈 비교 JavaScript처럼 신입 단계에서 익숙하지 않은 구현을
-                    학습·보완하고, 코드 정리와 반응형·접근성을 검토하는 데
-                    활용했습니다.
-                  </li>
-                </ul>
-              </section>
-            </div>
-            <dl class="project-meta">
-              <div>
-                <dt>ROLE</dt>
-                <dd>개인 실험 · ComfyUI 적용 · 웹 인터랙션 구현</dd>
-              </div>
-              <div>
-                <dt>TOOLS</dt>
-                <dd>ComfyUI · HTML · CSS · JavaScript · SVG</dd>
-              </div>
-              <div>
-                <dt>POINT</dt>
-                <dd>반복 실행 · 마스크/앞뒤 영역 · 상품 UI</dd>
-              </div>
-            </dl>
+            </li>
+            <li>
+              <a href="#project-fold"
+                ><span class="cv-learn__img"
+                  ><img
+                    src="assets/fold.png"
+                    alt=""
+                    width="1440"
+                    height="900"
+                    loading="lazy" /></span
+                ><strong>움직임이 있는 화면</strong
+                ><span>SVG 제품 그래픽, 접기·펼치기, 스크롤 애니메이션</span></a
+              >
+            </li>
+            <li>
+              <a href="#project-comfy"
+                ><span class="cv-learn__img"
+                  ><img
+                    src="assets/comfyui.png"
+                    alt=""
+                    width="1440"
+                    height="900"
+                    loading="lazy" /></span
+                ><strong>AI 이미지와 웹 기능 연결</strong
+                ><span>ComfyUI 반복 실행 · 마스크 · 상품 인터랙션</span></a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="work-filter" role="group" aria-label="분야별로 걸러 보기">
+          <button type="button" data-category="all" aria-pressed="true">
+            전체 <span>4</span>
+          </button>
+          <button type="button" data-category="ai" aria-pressed="false">
+            AI·이미지 <span>1</span>
+          </button>
+          <button
+            type="button"
+            data-category="interaction"
+            aria-pressed="false"
+          >
+            인터랙션 <span>1</span>
+          </button>
+          <button type="button" data-category="responsive" aria-pressed="false">
+            반응형 UI <span>2</span>
+          </button>
+        </div>
+        <p class="sr-only filter-status" aria-live="polite"></p>
+
+        <div class="project-grid">
+          <article class="project-card" id="project-comfy" data-category="ai">
             <a
-              class="project-link"
+              class="project-visual"
               href="https://summerr-min.github.io/comfyui_product_page/"
               target="_blank"
               rel="noopener"
+              aria-label="COMFYUI × FITLUNA 프로젝트 새 탭에서 보기"
             >
-              프로젝트 보기
+              <img
+                src="assets/comfyui.png"
+                alt="ComfyUI 결과물을 웹 기능으로 연결한 상품 페이지의 메인 화면"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-          </div>
-        </article>
+            <div class="project-info">
+              <p class="project-type">GENERATIVE AI · WEB INTERACTION</p>
+              <h3>COMFYUI × FITLUNA</h3>
+              <p class="project-description">
+                채팅형 AI로 상품 이미지를 수정할 때 포즈·상품 형태·글자가 함께
+                바뀌고, 요청마다 사용량이 차감되는 문제를 줄이기 위해 로컬
+                ComfyUI 작업 과정을 실험했습니다. 설정값만 바꿔 같은 조건으로
+                다시 실행하고, 마스크와 앞뒤 영역 정보를 웹 인터랙션으로
+                연결했습니다.
+              </p>
+              <details class="project-more">
+                <summary>구현 과정과 역할</summary>
+                <dl class="ai-note">
+                  <div>
+                    <dt>AI가 한 일</dt>
+                    <dd>이미지 생성(Gemini)·보정(ComfyUI)에 사용</dd>
+                  </div>
+                  <div>
+                    <dt>내가 한 일</dt>
+                    <dd>화면 코딩은 직접, AI는 학습·코드 리뷰</dd>
+                  </div>
+                </dl>
+                <dl class="project-meta">
+                  <div>
+                    <dt>ROLE</dt>
+                    <dd>개인 실험 · ComfyUI 적용 · 웹 인터랙션 구현</dd>
+                  </div>
+                  <div>
+                    <dt>TOOLS</dt>
+                    <dd>ComfyUI · HTML · CSS · JavaScript · SVG</dd>
+                  </div>
+                  <div>
+                    <dt>POINT</dt>
+                    <dd>반복 실행 · 마스크/앞뒤 영역 · 상품 UI</dd>
+                  </div>
+                </dl>
+                <div class="project-breakdown">
+                  <section class="project-breakdown__group">
+                    <p class="project-breakdown__label">PROJECT DIRECTION</p>
+                    <h4>채팅형 AI에서 확인한 문제를 작업 기준으로 정리</h4>
+                    <ul class="project-breakdown__list">
+                      <li>
+                        <strong>반복 수정의 일관성</strong>
+                        색상만 바꾸려 해도 포즈와 상품 형태가 달라지고, 선명하게
+                        만드는 과정에서 상품 글자가 바뀌는 사례를 비교했습니다.
+                      </li>
+                      <li>
+                        <strong>로컬 반복 실행</strong>
+                        요청 단위의 유료 사용량 차감 없이 이미지와 설정값을 바꿔
+                        같은 작업을 다시 실행하고, 사용한 조건을 기록했습니다.
+                      </li>
+                      <li>
+                        <strong>도구의 한계 구분</strong>
+                        ComfyUI도 뭉개진 글자를 정확히 복원하지 못해, 글자는
+                        이미지에 맡기지 않고 HTML로 처리했습니다.
+                      </li>
+                    </ul>
+                  </section>
 
-        <article class="project-card project-card--fold" id="project-fold">
-          <a
-            class="project-visual"
-            href="https://summerr-min.github.io/fold_funding/"
-            target="_blank"
-            rel="noopener"
-            aria-label="FOLD 프로젝트 새 탭에서 보기"
-          >
-            <img
-              src="assets/fold.png"
-              alt="접히는 실리콘 텀블러 FOLD 펀딩 페이지의 메인 화면"
-            />
-            <span class="visual-index">02</span>
-          </a>
-          <div class="project-info">
-            <p class="project-type">PRODUCT LANDING · INTERACTION</p>
-            <h3>FOLD</h3>
-            <p class="project-description">
-              가상의 접이식 텀블러를 소개하는 펀딩 랜딩 페이지입니다. 콘텐츠
-              흐름과 SVG 제품 그래픽, 핵심 인터랙션을 직접 설계·구현하고, AI는
-              GSAP 학습과 반응형·접근성 코드 리뷰에 활용했습니다.
-            </p>
-            <div class="project-breakdown">
-              <section class="project-breakdown__group">
-                <p class="project-breakdown__label">PROJECT DIRECTION</p>
-                <h4>직접 정한 기획과 핵심 구조</h4>
-                <ul class="project-breakdown__list">
-                  <li>
-                    <strong>콘텐츠 흐름 및 문서 구조</strong>
-                    제품 특징, 펀딩 현황, 상세 사양, 색상, 브랜드 스토리가 자연스럽게
-                    이어지도록 구성하고 시맨틱 태그와 설명 목록으로 마크업했습니다.
-                  </li>
-                  <li>
-                    <strong>SVG 및 핵심 인터랙션</strong>
-                    별도 이미지 없이 제품의 펼친 모습과 접힌 모습을 SVG로 제작하고,
-                    접기·펼치기와 색상 선택 상태가 제품 그래픽에 연결되도록 했습니다.
-                  </li>
-                  <li>
-                    <strong>JavaScript 및 반응형 구성</strong>
-                    테마 전환과 스크롤 진행률을 구현하고 CSS를 역할별로 분리해 여러
-                    화면 크기에 대응했습니다.
-                  </li>
-                </ul>
-              </section>
-
-              <section
-                class="project-breakdown__group project-breakdown__group--ai"
+                  <section
+                    class="project-breakdown__group project-breakdown__group--ai"
+                  >
+                    <h4>ComfyUI 결과물을 실제 웹 기능으로 연결</h4>
+                    <p class="project-breakdown__intro">
+                      무료 공개 템플릿에 이미지와 설정값을 적용해 필요한
+                      결과물을 만들고, SVG·CSS·JavaScript로 상품 페이지 기능에
+                      연결했습니다.
+                    </p>
+                    <ul class="project-breakdown__list">
+                      <li>
+                        <strong>이미지 영역 분리</strong>
+                        옷 영역 마스크와 사진의 앞뒤 영역 정보를 만들어 효과를
+                        적용할 위치를 구분했습니다.
+                      </li>
+                      <li>
+                        <strong>상품 페이지 인터랙션</strong>
+                        입체 배너, 컬러 옵션, 상품 이미지 전환, 라인아트 사이즈
+                        비교 기능을 구현했습니다.
+                      </li>
+                      <li>
+                        <strong>AI 활용 범위</strong>
+                        Gemini는 초기 이미지 제작, ComfyUI는 이미지 처리에
+                        사용하고, 대화형 AI는 입체 배너의 움직임, SVG
+                        마스크·필터, 자동 미리보기와 사이즈 비교 JavaScript처럼
+                        신입 단계에서 익숙하지 않은 구현을 학습·보완하고, 코드
+                        정리와 반응형·접근성을 검토하는 데 활용했습니다.
+                      </li>
+                    </ul>
+                  </section>
+                </div>
+              </details>
+              <a
+                class="project-link"
+                href="https://summerr-min.github.io/comfyui_product_page/"
+                target="_blank"
+                rel="noopener"
               >
-                <h4>AI로 학습하고 점검한 부분</h4>
-                <p class="project-breakdown__intro">
-                  GSAP 사용법을 학습하고, 320px·768px·1440px 화면과 키보드 조작,
-                  라이브러리가 로드되지 않는 상황을 AI와 함께 점검했습니다.
-                </p>
-                <ul class="project-breakdown__list">
-                  <li>
-                    <strong>라이브러리 학습 및 적용</strong>
-                    GSAP·ScrollTrigger를 학습하고 제품 구조와 접히는 과정을
-                    보여주는 스크롤 애니메이션을 적용했습니다.
-                  </li>
-                  <li>
-                    <strong>반응형 및 조작 방식 보완</strong>
-                    320px·768px·1440px 화면을 점검하고 모바일 내비게이션과 제품 상세
-                    단계 선택 버튼을 추가했습니다.
-                  </li>
-                  <li>
-                    <strong>웹 접근성</strong>
-                    키보드 포커스와 ARIA 상태값을 보완하고, 색상·접힘·펀딩 상태가
-                    스크린리더에 전달되도록 했으며 모션 감소 설정에 대응했습니다.
-                  </li>
-                  <li>
-                    <strong>애니메이션 안정성</strong>
-                    GSAP·ScrollTrigger가 로드되지 않아도 핵심 콘텐츠와 기본 조작이
-                    유지되도록 대체 동작을 추가했습니다.
-                  </li>
-                </ul>
-              </section>
+                프로젝트 보기
+              </a>
             </div>
-            <dl class="project-meta">
-              <div>
-                <dt>ROLE</dt>
-                <dd>개인 기획 · 핵심 구조 설계 · AI 코드 점검</dd>
-              </div>
-              <div>
-                <dt>TOOLS</dt>
-                <dd>HTML · CSS · JavaScript · SVG · GSAP</dd>
-              </div>
-              <div>
-                <dt>POINT</dt>
-                <dd>ScrollTrigger · 반응형 · 웹 접근성</dd>
-              </div>
-            </dl>
+          </article>
+          <article
+            class="project-card"
+            id="project-fold"
+            data-category="interaction"
+          >
             <a
-              class="project-link"
+              class="project-visual"
               href="https://summerr-min.github.io/fold_funding/"
               target="_blank"
               rel="noopener"
+              aria-label="FOLD 프로젝트 새 탭에서 보기"
             >
-              프로젝트 보기
+              <img
+                src="assets/fold.png"
+                alt="접히는 실리콘 텀블러 FOLD 펀딩 페이지의 메인 화면"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-          </div>
-        </article>
+            <div class="project-info">
+              <p class="project-type">PRODUCT LANDING · INTERACTION</p>
+              <h3>FOLD</h3>
+              <p class="project-description">
+                가상의 접이식 텀블러를 소개하는 펀딩 랜딩 페이지입니다. 콘텐츠
+                흐름과 SVG 제품 그래픽, 핵심 인터랙션을 직접 설계·구현하고, AI는
+                GSAP 학습과 반응형·접근성 코드 리뷰에 활용했습니다.
+              </p>
+              <details class="project-more">
+                <summary>구현 과정과 역할</summary>
+                <dl class="ai-note">
+                  <div>
+                    <dt>AI가 한 일</dt>
+                    <dd>GSAP 학습, 반응형·접근성 코드 리뷰에만 사용</dd>
+                  </div>
+                  <div>
+                    <dt>내가 한 일</dt>
+                    <dd>설계·구현은 직접</dd>
+                  </div>
+                </dl>
+                <dl class="project-meta">
+                  <div>
+                    <dt>ROLE</dt>
+                    <dd>개인 기획 · 핵심 구조 설계 · AI 코드 점검</dd>
+                  </div>
+                  <div>
+                    <dt>TOOLS</dt>
+                    <dd>HTML · CSS · JavaScript · SVG · GSAP</dd>
+                  </div>
+                  <div>
+                    <dt>POINT</dt>
+                    <dd>ScrollTrigger · 반응형 · 웹 접근성</dd>
+                  </div>
+                </dl>
+                <div class="project-breakdown">
+                  <section class="project-breakdown__group">
+                    <p class="project-breakdown__label">PROJECT DIRECTION</p>
+                    <h4>직접 정한 기획과 핵심 구조</h4>
+                    <ul class="project-breakdown__list">
+                      <li>
+                        <strong>콘텐츠 흐름 및 문서 구조</strong>
+                        제품 특징, 펀딩 현황, 상세 사양, 색상, 브랜드 스토리가
+                        자연스럽게 이어지도록 구성하고 시맨틱 태그와 설명
+                        목록으로 마크업했습니다.
+                      </li>
+                      <li>
+                        <strong>SVG 및 핵심 인터랙션</strong>
+                        별도 이미지 없이 제품의 펼친 모습과 접힌 모습을 SVG로
+                        제작하고, 접기·펼치기와 색상 선택 상태가 제품 그래픽에
+                        연결되도록 했습니다.
+                      </li>
+                      <li>
+                        <strong>JavaScript 및 반응형 구성</strong>
+                        테마 전환과 스크롤 진행률을 구현하고 CSS를 역할별로
+                        분리해 여러 화면 크기에 대응했습니다.
+                      </li>
+                    </ul>
+                  </section>
 
-        <article
-          class="project-card project-card--nonfiction"
-          id="project-nonfiction"
-        >
-          <a
-            class="project-visual"
-            href="https://summerr-min.github.io/nonfiction_portfolio/"
-            target="_blank"
-            rel="noopener"
-            aria-label="NONFICTION UI 프로젝트 새 탭에서 보기"
-          >
-            <img
-              src="assets/nonfiction.png"
-              alt="NONFICTION 쇼핑몰 UI 퍼블리싱 프로젝트의 메인 화면"
-            />
-            <span class="visual-index">03</span>
-          </a>
-          <div class="project-info">
-            <p class="project-type">CLONE CODING · RESPONSIVE</p>
-            <h3>NONFICTION<br />UI</h3>
-            <p class="project-description">
-              논픽션 공식 사이트의 메인 화면을 분석해 시작한 비상업적 클론 코딩
-              프로젝트입니다. 상품 상세 페이지와 옵션·수량 선택, 메인·상세 공통
-              장바구니를 추가해 상품 탐색부터 담기까지의 흐름을 확장했습니다.
-            </p>
-            <div class="project-breakdown">
-              <section
-                class="project-breakdown__group project-breakdown__group--ai"
+                  <section
+                    class="project-breakdown__group project-breakdown__group--ai"
+                  >
+                    <h4>AI로 학습하고 점검한 부분</h4>
+                    <p class="project-breakdown__intro">
+                      GSAP 사용법을 학습하고, 320px·768px·1440px 화면과 키보드
+                      조작, 라이브러리가 로드되지 않는 상황을 AI와 함께
+                      점검했습니다.
+                    </p>
+                    <ul class="project-breakdown__list">
+                      <li>
+                        <strong>라이브러리 학습 및 적용</strong>
+                        GSAP·ScrollTrigger를 학습하고 제품 구조와 접히는 과정을
+                        보여주는 스크롤 애니메이션을 적용했습니다.
+                      </li>
+                      <li>
+                        <strong>반응형 및 조작 방식 보완</strong>
+                        320px·768px·1440px 화면을 점검하고 모바일 내비게이션과
+                        제품 상세 단계 선택 버튼을 추가했습니다.
+                      </li>
+                      <li>
+                        <strong>웹 접근성</strong>
+                        키보드 포커스와 ARIA 상태값을 보완하고, 색상·접힘·펀딩
+                        상태가 스크린리더에 전달되도록 했으며 모션 감소 설정에
+                        대응했습니다.
+                      </li>
+                      <li>
+                        <strong>애니메이션 안정성</strong>
+                        GSAP·ScrollTrigger가 로드되지 않아도 핵심 콘텐츠와 기본
+                        조작이 유지되도록 대체 동작을 추가했습니다.
+                      </li>
+                    </ul>
+                  </section>
+                </div>
+              </details>
+              <a
+                class="project-link"
+                href="https://summerr-min.github.io/fold_funding/"
+                target="_blank"
+                rel="noopener"
               >
-                <h4>구현 과정에서 AI로 점검한 부분</h4>
-                <p class="project-breakdown__intro">
-                  공식 사이트를 분석해 구현 범위와 화면 흐름을 정했습니다. AI는 상품
-                  데이터 구조, 장바구니 상태 처리, 모바일 메뉴와 키보드 포커스를
-                  점검할 때 활용했습니다.
-                </p>
-                <ul class="project-breakdown__list">
-                  <li>
-                    <strong>이커머스 메인 UI</strong>
-                    고정 헤더와 이미지 메가 메뉴, Swiper 슬라이드, 상품 호버 효과,
-                    PC 4열·태블릿 3열·모바일 2열 상품 그리드를 구현했습니다.
-                  </li>
-                  <li>
-                    <strong>데이터 기반 상품 상세</strong>
-                    6개 상품 정보를 JavaScript 데이터로 관리하고 하나의 상세 페이지에
-                    상품별 옵션, 향 노트, 스토리, 추천 상품을 연결했습니다.
-                  </li>
-                  <li>
-                    <strong>옵션·수량 및 가격 처리</strong>
-                    옵션과 수량 선택에 따라 가격이 바뀌도록 구현하고 모바일 하단 구매
-                    버튼으로 주요 동작에 쉽게 접근할 수 있게 했습니다.
-                  </li>
-                  <li>
-                    <strong>메인·상세 공통 장바구니</strong>
-                    localStorage를 활용해 페이지를 이동하거나 새로고침해도 상품이
-                    유지되도록 하고 수량 변경, 삭제, 합계 계산을 구현했습니다.
-                  </li>
-                  <li>
-                    <strong>반응형 및 접근성</strong>
-                    모바일 메뉴와 키보드 포커스를 보완하고 장바구니와 선택 상태에
-                    필요한 ARIA 정보를 적용했습니다.
-                  </li>
-                </ul>
-              </section>
+                프로젝트 보기
+              </a>
             </div>
-            <dl class="project-meta">
-              <div>
-                <dt>ROLE</dt>
-                <dd>개인 클론코딩 · AI 코드 점검</dd>
-              </div>
-              <div>
-                <dt>TOOLS</dt>
-                <dd>HTML · CSS · JavaScript · Swiper</dd>
-              </div>
-              <div>
-                <dt>POINT</dt>
-                <dd>상품 상세 · 옵션/수량 · 공통 장바구니</dd>
-              </div>
-            </dl>
+          </article>
+          <article
+            class="project-card"
+            id="project-nonfiction"
+            data-category="responsive"
+          >
             <a
-              class="project-link"
+              class="project-visual"
               href="https://summerr-min.github.io/nonfiction_portfolio/"
               target="_blank"
               rel="noopener"
+              aria-label="NONFICTION UI 프로젝트 새 탭에서 보기"
             >
-              프로젝트 보기
+              <img
+                src="assets/nonfiction.png"
+                alt="NONFICTION 쇼핑몰 UI 퍼블리싱 프로젝트의 메인 화면"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-          </div>
-        </article>
-
-        <article class="project-card project-card--cafe" id="project-cafe">
-          <a
-            class="project-visual"
-            href="https://summerr-min.github.io/cafe_portfolio/"
-            target="_blank"
-            rel="noopener"
-            aria-label="ATELIER MOMENT 프로젝트 새 탭에서 보기"
+            <div class="project-info">
+              <p class="project-type">CLONE CODING · RESPONSIVE</p>
+              <h3>NONFICTION UI</h3>
+              <p class="project-description">
+                논픽션 공식 사이트의 메인 화면을 분석해 시작한 비상업적 클론
+                코딩 프로젝트입니다. 상품 상세 페이지와 옵션·수량 선택,
+                메인·상세 공통 장바구니를 추가해 상품 탐색부터 담기까지의 흐름을
+                확장했습니다.
+              </p>
+              <details class="project-more">
+                <summary>구현 과정과 역할</summary>
+                <dl class="ai-note">
+                  <div>
+                    <dt>AI가 한 일</dt>
+                    <dd>데이터 구조·장바구니·키보드 포커스 점검에만 사용</dd>
+                  </div>
+                  <div>
+                    <dt>내가 한 일</dt>
+                    <dd>구현은 직접</dd>
+                  </div>
+                </dl>
+                <dl class="project-meta">
+                  <div>
+                    <dt>ROLE</dt>
+                    <dd>개인 클론코딩 · AI 코드 점검</dd>
+                  </div>
+                  <div>
+                    <dt>TOOLS</dt>
+                    <dd>HTML · CSS · JavaScript · Swiper</dd>
+                  </div>
+                  <div>
+                    <dt>POINT</dt>
+                    <dd>상품 상세 · 옵션/수량 · 공통 장바구니</dd>
+                  </div>
+                </dl>
+                <div class="project-breakdown">
+                  <section
+                    class="project-breakdown__group project-breakdown__group--ai"
+                  >
+                    <h4>구현 과정에서 AI로 점검한 부분</h4>
+                    <p class="project-breakdown__intro">
+                      공식 사이트를 분석해 구현 범위와 화면 흐름을 정했습니다.
+                      AI는 상품 데이터 구조, 장바구니 상태 처리, 모바일 메뉴와
+                      키보드 포커스를 점검할 때 활용했습니다.
+                    </p>
+                    <ul class="project-breakdown__list">
+                      <li>
+                        <strong>이커머스 메인 UI</strong>
+                        고정 헤더와 이미지 메가 메뉴, Swiper 슬라이드, 상품 호버
+                        효과, PC 4열·태블릿 3열·모바일 2열 상품 그리드를
+                        구현했습니다.
+                      </li>
+                      <li>
+                        <strong>데이터 기반 상품 상세</strong>
+                        6개 상품 정보를 JavaScript 데이터로 관리하고 하나의 상세
+                        페이지에 상품별 옵션, 향 노트, 스토리, 추천 상품을
+                        연결했습니다.
+                      </li>
+                      <li>
+                        <strong>옵션·수량 및 가격 처리</strong>
+                        옵션과 수량 선택에 따라 가격이 바뀌도록 구현하고 모바일
+                        하단 구매 버튼으로 주요 동작에 쉽게 접근할 수 있게
+                        했습니다.
+                      </li>
+                      <li>
+                        <strong>메인·상세 공통 장바구니</strong>
+                        localStorage를 활용해 페이지를 이동하거나 새로고침해도
+                        상품이 유지되도록 하고 수량 변경, 삭제, 합계 계산을
+                        구현했습니다.
+                      </li>
+                      <li>
+                        <strong>반응형 및 접근성</strong>
+                        모바일 메뉴와 키보드 포커스를 보완하고 장바구니와 선택
+                        상태에 필요한 ARIA 정보를 적용했습니다.
+                      </li>
+                    </ul>
+                  </section>
+                </div>
+              </details>
+              <a
+                class="project-link"
+                href="https://summerr-min.github.io/nonfiction_portfolio/"
+                target="_blank"
+                rel="noopener"
+              >
+                프로젝트 보기
+              </a>
+            </div>
+          </article>
+          <article
+            class="project-card"
+            id="project-cafe"
+            data-category="responsive"
           >
-            <img
-              src="assets/cafe.png"
-              alt="ATELIER MOMENT 로스터리 카페 웹사이트의 메인 화면"
-            />
-            <span class="visual-index">04</span>
-          </a>
-          <div class="project-info">
-            <p class="project-type">BRAND WEBSITE · RESPONSIVE</p>
-            <h3>ATELIER<br />MOMENT</h3>
-            <p class="project-description">
-              로스터리 카페의 정체성을 살린 반응형 원페이지 사이트입니다.
-              PC·태블릿·모바일 화면에 맞춘 메뉴와 카테고리 필터를
-              구현했습니다.
-            </p>
-            <dl class="project-meta">
-              <div>
-                <dt>ROLE</dt>
-                <dd>개인 퍼블리싱</dd>
-              </div>
-              <div>
-                <dt>TOOLS</dt>
-                <dd>HTML · CSS · JavaScript</dd>
-              </div>
-              <div>
-                <dt>POINT</dt>
-                <dd>메뉴 필터 · 모바일 메뉴</dd>
-              </div>
-            </dl>
             <a
-              class="project-link"
+              class="project-visual"
               href="https://summerr-min.github.io/cafe_portfolio/"
               target="_blank"
               rel="noopener"
+              aria-label="ATELIER MOMENT 프로젝트 새 탭에서 보기"
             >
-              프로젝트 보기
+              <img
+                src="assets/cafe.png"
+                alt="ATELIER MOMENT 로스터리 카페 웹사이트의 메인 화면"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-          </div>
-        </article>
+            <div class="project-info">
+              <p class="project-type">BRAND WEBSITE · RESPONSIVE</p>
+              <h3>ATELIER MOMENT</h3>
+              <p class="project-description">
+                로스터리 카페의 정체성을 살린 반응형 원페이지 사이트입니다.
+                PC·태블릿·모바일 화면에 맞춘 메뉴와 카테고리 필터를
+                구현했습니다.
+              </p>
+              <details class="project-more">
+                <summary>구현 과정과 역할</summary>
+                <dl class="ai-note ai-note--none">
+                  <div>
+                    <dt>AI가 한 일</dt>
+                    <dd>사용하지 않음</dd>
+                  </div>
+                  <div>
+                    <dt>내가 한 일</dt>
+                    <dd>기획·코딩 모두 직접</dd>
+                  </div>
+                </dl>
+                <dl class="project-meta">
+                  <div>
+                    <dt>ROLE</dt>
+                    <dd>개인 퍼블리싱</dd>
+                  </div>
+                  <div>
+                    <dt>TOOLS</dt>
+                    <dd>HTML · CSS · JavaScript</dd>
+                  </div>
+                  <div>
+                    <dt>POINT</dt>
+                    <dd>메뉴 필터 · 모바일 메뉴</dd>
+                  </div>
+                </dl>
+              </details>
+              <a
+                class="project-link"
+                href="https://summerr-min.github.io/cafe_portfolio/"
+                target="_blank"
+                rel="noopener"
+              >
+                프로젝트 보기
+              </a>
+            </div>
+          </article>
+        </div>
       </section>
 
       <section
@@ -527,14 +650,14 @@
           <article>
             <span>01</span>
             <h3>HTML</h3>
-            <p>제목, 목록, 버튼 등 콘텐츠의 관계가 드러나는 태그를 사용합니다.</p>
+            <p>
+              제목, 목록, 버튼 등 콘텐츠의 관계가 드러나는 태그를 사용합니다.
+            </p>
           </article>
           <article>
             <span>02</span>
             <h3>CSS</h3>
-            <p>
-              Grid·Flexbox와 미디어 쿼리로 PC와 모바일 화면을 구성합니다.
-            </p>
+            <p>Grid·Flexbox와 미디어 쿼리로 PC와 모바일 화면을 구성합니다.</p>
           </article>
           <article>
             <span>03</span>

@@ -1,49 +1,69 @@
-// 모바일 메뉴 요소
+// 모바일 메뉴
 const menuButton = document.querySelector(".menu-toggle");
 const menu = document.querySelector(".site-nav");
-const menuLinks = document.querySelectorAll(".site-nav a");
 
-function openMenu() {
-  menuButton.setAttribute("aria-expanded", "true");
-  menuButton.setAttribute("aria-label", "메뉴 닫기");
-  menu.classList.add("is-open");
-  document.body.classList.add("menu-open");
+function setMenuOpen(isOpen) {
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.setAttribute("aria-label", isOpen ? "메뉴 닫기" : "메뉴 열기");
+  menu.classList.toggle("is-open", isOpen);
+  document.body.classList.toggle("menu-open", isOpen);
 }
 
-function closeMenu() {
-  menuButton.setAttribute("aria-expanded", "false");
-  menuButton.setAttribute("aria-label", "메뉴 열기");
-  menu.classList.remove("is-open");
-  document.body.classList.remove("menu-open");
-}
+menuButton.addEventListener("click", () => {
+  setMenuOpen(!menu.classList.contains("is-open"));
+});
 
-function toggleMenu() {
-  const isOpen = menu.classList.contains("is-open");
-
-  if (isOpen) {
-    closeMenu();
-  } else {
-    openMenu();
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menu.classList.contains("is-open")) {
+    setMenuOpen(false);
+    menuButton.focus();
   }
-}
+});
 
-function closeMenuWithEscape(event) {
-  if (event.key === "Escape") {
-    closeMenu();
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 860 && menu.classList.contains("is-open")) {
+    setMenuOpen(false);
   }
+});
+
+for (const link of menu.querySelectorAll("a")) {
+  link.addEventListener("click", () => setMenuOpen(false));
 }
 
-function closeMenuOnDesktop() {
-  if (window.innerWidth > 860) {
-    closeMenu();
+// 프로젝트 카테고리
+const filterButtons = document.querySelectorAll(".work-filter button");
+const projectCards = document.querySelectorAll(".project-grid .project-card");
+const filterStatus = document.querySelector(".filter-status");
+
+function showProjects(category) {
+  let count = 0;
+
+  for (const button of filterButtons) {
+    button.setAttribute(
+      "aria-pressed",
+      String(button.dataset.category === category),
+    );
   }
+
+  for (const card of projectCards) {
+    card.hidden = category !== "all" && card.dataset.category !== category;
+    if (!card.hidden) count += 1;
+  }
+
+  filterStatus.textContent = `${count}개 작업을 표시합니다.`;
 }
 
-// 버튼, 키보드, 화면 크기 변경 이벤트
-menuButton.addEventListener("click", toggleMenu);
-document.addEventListener("keydown", closeMenuWithEscape);
-window.addEventListener("resize", closeMenuOnDesktop);
+for (const button of filterButtons) {
+  button.addEventListener("click", () => showProjects(button.dataset.category));
+}
 
-for (let i = 0; i < menuLinks.length; i += 1) {
-  menuLinks[i].addEventListener("click", closeMenu);
+// 필터로 숨은 프로젝트의 링크를 누르면 전체 목록으로 복귀
+const projectLinks = document.querySelectorAll('a[href^="#project-"]');
+
+for (const link of projectLinks) {
+  link.addEventListener("click", () => {
+    const projectId = link.hash.slice(1);
+    const card = document.getElementById(projectId);
+    if (card && card.hidden) showProjects("all");
+  });
 }
