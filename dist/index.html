@@ -195,10 +195,10 @@
         </div>
         <div class="work-filter" role="group" aria-label="분야별로 걸러 보기">
           <button type="button" data-category="all" aria-pressed="true">
-            전체 <span>4</span>
+            전체 <span>5</span>
           </button>
           <button type="button" data-category="ai" aria-pressed="false">
-            AI·이미지 <span>1</span>
+            AI·이미지 <span>2</span>
           </button>
           <button
             type="button"
@@ -325,6 +325,97 @@
               <a
                 class="project-link"
                 href="https://summerr-min.github.io/comfyui_product_page/"
+                target="_blank"
+                rel="noopener"
+              >
+                프로젝트 보기
+              </a>
+            </div>
+          </article>
+          <article
+            class="project-card"
+            id="project-channelcut"
+            data-category="ai"
+          >
+            <a
+              class="project-visual"
+              href="https://summerr-min.github.io/channelcut_image_tool/"
+              target="_blank"
+              rel="noopener"
+              aria-label="채널컷 프로젝트 새 탭에서 보기"
+            >
+              <img
+                src="assets/channelcut.png"
+                alt="채널컷에서 예시 상품 사진을 여러 규격으로 변환한 미리보기 화면"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="project-info">
+              <p class="project-type">IMAGE TOOL · BROWSER-BASED</p>
+              <h3>채널컷 (ChannelCut)</h3>
+              <p class="project-description">
+                상품 사진 한 장으로 썸네일·피드·배너 시안을 만들어 비교하는
+                브라우저 도구입니다. 세밀한 보정에 들어가기 전에, 여러 규격에서
+                상품이 얼마나 보이고 문구가 어디에 들어가는지 빠르게 확인하고
+                싶어 만들었습니다.
+              </p>
+              <details class="project-more">
+                <summary>구현 과정과 역할</summary>
+                <dl class="ai-note">
+                  <div>
+                    <dt>AI가 한 일</dt>
+                    <dd>
+                      이미지 규격 변환, 미리보기, ZIP 저장 기능의 코드 작성과
+                      수정
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>내가 한 일</dt>
+                    <dd>
+                      필요한 기능과 작업 순서를 정하고, 사진 선택부터 결과 저장까지
+                      사용 흐름을 확인하며 수정 방향 정리
+                    </dd>
+                  </div>
+                </dl>
+                <dl class="project-meta">
+                  <div>
+                    <dt>ROLE</dt>
+                    <dd>개인 기획 · 사용 흐름 설계 · AI 활용 제작</dd>
+                  </div>
+                  <div>
+                    <dt>TOOLS</dt>
+                    <dd>HTML · CSS · JavaScript · Canvas API · JSZip</dd>
+                  </div>
+                  <div>
+                    <dt>POINT</dt>
+                    <dd>규격별 미리보기 · 여백과 문구 조절 · ZIP 저장</dd>
+                  </div>
+                </dl>
+                <div class="project-breakdown">
+                  <section class="project-breakdown__group">
+                    <p class="project-breakdown__label">PROJECT DIRECTION</p>
+                    <h4>채널별 시안을 빠르게 비교하고 저장</h4>
+                    <ul class="project-breakdown__list">
+                      <li>
+                        <strong>여러 규격에서 첫인상 확인</strong>
+                        한 장으로 여러 크기의 시안을 만들고, 상품이 잘리는 위치와
+                        여백을 비교할 수 있도록 구성했습니다.
+                      </li>
+                      <li>
+                        <strong>확인한 시안 바로 저장</strong>
+                        배경과 문구를 조절한 뒤, 필요한 이미지만 받거나 선택한
+                        결과를 ZIP으로 묶을 수 있게 했습니다.
+                      </li>
+                    </ul>
+                  </section>
+                </div>
+              </details>
+              <a
+                class="project-link"
+                href="https://summerr-min.github.io/channelcut_image_tool/"
                 target="_blank"
                 rel="noopener"
               >
