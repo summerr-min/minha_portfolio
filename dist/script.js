@@ -32,8 +32,18 @@ for (const link of menu.querySelectorAll("a")) {
 
 // 프로젝트 카테고리
 const filterButtons = document.querySelectorAll(".work-filter button");
-const projectCards = document.querySelectorAll(".project-grid .project-card");
+const projectCards = Array.from(
+  document.querySelectorAll(".project-grid .project-card"),
+);
 const filterStatus = document.querySelector(".filter-status");
+const projectTotals = document.querySelectorAll("[data-project-total]");
+const projectTotal = String(projectCards.length);
+
+for (const total of projectTotals) {
+  total.textContent = total.hasAttribute("data-project-total-padded")
+    ? projectTotal.padStart(2, "0")
+    : projectTotal;
+}
 
 function showProjects(category) {
   let count = 0;
@@ -54,7 +64,13 @@ function showProjects(category) {
 }
 
 for (const button of filterButtons) {
-  button.addEventListener("click", () => showProjects(button.dataset.category));
+  const category = button.dataset.category;
+  const count =
+    category === "all"
+      ? projectCards.length
+      : projectCards.filter((card) => card.dataset.category === category).length;
+  button.querySelector("span").textContent = String(count);
+  button.addEventListener("click", () => showProjects(category));
 }
 
 // 필터로 숨은 프로젝트의 링크를 누르면 전체 목록으로 복귀
