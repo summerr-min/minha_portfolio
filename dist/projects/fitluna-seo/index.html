@@ -34,7 +34,7 @@
       <li><b>만든 것</b> 한·영 상품 상세 페이지에 JSON-LD, hreflang, 사이트맵 적용</li>
       <li><b>부딪힌 문제</b> 배포 전 임시 이미지 주소로 <span class="bad">오류 3개</span> → 주소 교체·배포 뒤 URL 검사에서 한·영 상품 페이지 각각 유효 3개</li>
       <li><b>배운 것</b> 검사 도구가 "틀렸다"고 해도 코드가 틀린 건 아닐 수 있다 → 오류를 펼쳐 실제 값을 확인하는 습관</li>
-      <li><b>확인한 것</b> 한·영 상품 페이지 Google 색인 확인 · 한국어 모바일 Lighthouse SEO 100점</li>
+      <li><b>확인한 것</b> 한·영 상품 페이지 Google 색인(검색 목록 등록) 확인 · 한국어 모바일 Lighthouse SEO 100점</li>
     </ol>
   </div>
   <dl class="meta">
@@ -74,7 +74,6 @@
     <li><a href="#s10">품질 측정</a></li>
     <li><a href="#result">결과 정리</a></li>
     <li><a href="#learn">배운 점</a></li>
-    <li><a href="#gloss">용어 풀이</a></li>
   </ol>
 </nav>
 <div class="content">
@@ -165,7 +164,7 @@
 <section id="s3" class="step">
   <h2><span class="no">03</span>리치 결과 테스트 1차 — 실패</h2>
   <p><span class="who me">나</span>테스트 실행·캡처</p>
-  <p>배포 전에 구글 <b>리치 결과 테스트</b>의 <b>코드</b> 탭에 한국어 상품 페이지의 HTML을 붙여 넣어 검사했습니다. 아래는 배송기간과 반품정책을 추가한 뒤, 실제 주소를 적용하기 전에 제 컴퓨터에서 다시 검사한 결과입니다.</p>
+  <p>구글 <b>리치 결과 테스트</b>는 검색 결과에 가격이나 탐색경로 같은 정보를 표시할 수 있는지 확인하는 도구입니다. 배포 전에는 한국어 상품 HTML을 <b>코드</b> 탭에 붙여 넣었습니다. 아래는 배송기간과 반품정책을 추가하고 실제 주소를 적용하기 전에 다시 검사한 결과입니다.</p>
   <figure><img src="기록/캡처/03_코드입력_재검사.png" alt="리치 결과 테스트 코드 탭에 HTML을 붙여 넣은 화면" loading="lazy"><figcaption>배포 전 다시 확인한 HTML 입력 화면</figcaption></figure>
   <figure><img src="기록/캡처/03_코드재검사_전체.png" alt="코드 재검사 결과: 항목 3개 감지, 일부 항목이 잘못됨" loading="lazy"><figcaption>코드 재검사 결과 · 항목 3개 감지, 일부 항목이 잘못됨</figcaption></figure>
   <table>
@@ -229,7 +228,7 @@
 <section id="s5" class="step">
   <h2><span class="no">05</span>영어판과 현지화</h2>
   <p><span class="who me">나</span>용어 방향 결정·확인 <span class="who ai">AI</span>번역 초안</p>
-  <p>같은 디자인으로 <code>/en/</code> 페이지를 만들고, 두 페이지가 서로를 가리키도록 <code>hreflang</code>을 달았습니다. 검색엔진이 "같은 상품의 한국어판·영어판"으로 묶어 이해하고, 사용자 언어에 맞는 쪽을 보여 주게 하기 위해서입니다.</p>
+  <p>같은 디자인으로 <code>/en/</code> 페이지를 만들고, <code>hreflang</code>(언어별 페이지 연결)으로 두 주소를 연결했습니다. 검색엔진이 같은 상품의 한국어판과 영어판임을 파악하고, 검색 언어에 맞는 페이지를 보여 주는 데 도움이 됩니다.</p>
 <pre data-file="ko·en/index.html — &lt;head&gt;"><code>&lt;link rel="alternate" hreflang="ko" href=".../ko/"&gt;
 &lt;link rel="alternate" hreflang="en" href=".../en/"&gt;
 &lt;link rel="alternate" hreflang="x-default" href=".../ko/"&gt;</code></pre>
@@ -256,7 +255,7 @@
 
 <section id="s6" class="step">
   <h2><span class="no">06</span>sitemap·robots</h2>
-  <p>검색 로봇이 사이트를 돌아다닐 때(크롤링) 보는 안내 파일 두 개를 만들었습니다.</p>
+  <p>크롤링은 검색 로봇이 페이지를 찾아 내용을 읽는 과정입니다. <code>sitemap.xml</code>에는 검색엔진에 알려 줄 페이지 주소를 담았고, <code>robots.txt</code> 예시에는 검색 로봇의 접근 범위를 적었습니다. 이 프로젝트의 사이트맵은 Google 서치 콘솔에 직접 제출했습니다.</p>
   <div class="two">
 <pre data-file="robots.txt"><code># robots.txt
 User-agent: *
@@ -393,33 +392,12 @@ Sitemap: .../sitemap.xml</code></pre>
 <section id="learn">
   <h2><span class="no">12</span>배운 점</h2>
   <ul>
-    <li><b>검사 도구가 "틀렸다"고 해도 코드가 틀린 건 아닐 수 있다.</b> 1차 실패의 원인은 코드가 아니라 비워 둔 임시 주소였다. 오류 문장만 보지 않고 펼쳐서 실제 값을 확인하는 습관이 생겼다.</li>
-    <li><b>JSON-LD는 화면과 짝이다.</b> 정보를 더 넣고 싶으면 화면부터 고쳐야 한다.</li>
-    <li><b>경고를 다 없애는 게 목표는 아니다.</b> 별점·리뷰 경고는 정직하게 남겨 두는 쪽을 골랐다.</li>
-    <li><b>다국어는 번역이 아니라 현지화.</b> 색 이름, 통화, 배송 범위처럼 나라마다 다른 표현을 먼저 정해야 했다.</li>
-
+    <li><b>배포 전후 검사에서 확인하는 내용이 다르다는 걸 배웠습니다.</b> 코드 검사에서 발견한 이미지 주소 오류 3개는 공개 주소로 교체한 뒤, 한·영 페이지를 각각 재검사해 해결을 확인했습니다.</li>
+    <li><b>구조화 데이터는 상품 화면에 표시하는 정보와 맞췄습니다.</b> 가상 상품에 실제 후기가 없어 별점과 리뷰는 비워 두고, 검사에서 나온 선택 경고도 그대로 기록했습니다.</li>
   </ul>
 </section>
 
 
-
-<section id="gloss">
-  <h2><span class="no">+</span>용어 풀이</h2>
-  <div class="box">
-    <dl class="gloss">
-      <dt>SEO</dt><dd>검색 엔진 최적화. 구글 같은 검색 결과에 잘 나오게 하는 것</dd>
-
-      <dt>시맨틱 마크업</dt><dd>보이는 모양이 아니라 "의미"에 맞는 태그를 쓰는 것 (목록은 ol, 표는 table)</dd>
-      <dt>JSON-LD</dt><dd>페이지 정보를 검색엔진에게 정해진 형식으로 알려 주는 코드</dd>
-      <dt>리치 결과</dt><dd>검색 결과에 가격·경로 등이 함께 보이는 꾸며진 결과</dd>
-      <dt>canonical</dt><dd>"이 페이지의 대표 주소는 이것"이라고 알려 주는 태그</dd>
-      <dt>hreflang</dt><dd>"이 페이지의 다른 언어판은 여기"라고 알려 주는 태그</dd>
-      <dt>크롤링 · 색인</dt><dd>검색 로봇이 페이지를 읽어 가는 것 · 읽은 페이지를 검색 목록에 올리는 것</dd>
-      <dt>sitemap · robots</dt><dd>사이트 지도 · 로봇에게 "어디까지 봐도 되는지" 알려 주는 파일</dd>
-      <dt>현지화</dt><dd>단순 번역이 아니라 그 나라 사용자에게 자연스러운 표현·단위·형식으로 바꾸는 것</dd>
-    </dl>
-  </div>
-</section>
 
 </div></div>
 <div class="wrap">
