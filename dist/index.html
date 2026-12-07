@@ -15,10 +15,10 @@
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
-  <body>
+  <body id="top">
     <a class="skip-link" href="#main">본문 바로가기</a>
 
-    <header class="site-header" id="top">
+    <header class="site-header">
       <div class="header-inner">
         <a class="logo" href="#top" aria-label="송민하 포트폴리오 홈">
           MINHA<span>.</span>
@@ -73,34 +73,39 @@
             </div>
           </div>
 
-          <a
-            class="hero-feature"
-            href="#project-comfy"
-            aria-label="대표 작업: COMFYUI × FITLUNA 자세히 보기"
-          >
+          <article class="hero-feature" aria-labelledby="featured-title">
             <span class="hero-feature__label">대표 작업</span>
-            <span class="hero-feature__img"
-              ><img
+            <div class="hero-feature__img">
+              <img
                 src="assets/comfyui.png"
                 alt="ComfyUI 결과물을 웹 기능으로 연결한 상품 페이지의 메인 화면"
                 width="1440"
                 height="900"
                 fetchpriority="high"
                 decoding="async"
-            /></span>
-            <span class="hero-feature__body">
-              <strong>COMFYUI × FITLUNA</strong>
-              <span class="hero-feature__description"
-                >ComfyUI로 상품 이미지 보정 과정을 실험하고, 마스크와 앞뒤 영역
-                정보를 웹 인터랙션으로 연결한 프로젝트</span
+              />
+            </div>
+            <div class="hero-feature__body">
+              <h2 id="featured-title">COMFYUI × FITLUNA</h2>
+              <p class="hero-feature__description">
+                ComfyUI로 상품 이미지 보정 과정을 실험하고, 마스크와 앞뒤 영역
+                정보를 웹 인터랙션으로 연결한 프로젝트
+              </p>
+              <dl class="hero-feature__stats">
+                <div>
+                  <dt>반복 실행</dt>
+                  <dd>같은 조건으로 다시 실행</dd>
+                </div>
+                <div>
+                  <dt>웹 연결</dt>
+                  <dd>마스크 정보를 인터랙션에 적용</dd>
+                </div>
+              </dl>
+              <a class="hero-feature__more" href="#project-comfy"
+                >자세히 보기 →</a
               >
-              <span class="hero-feature__stats"
-                ><span><b>반복 실행</b>같은 조건으로 다시 실행</span
-                ><span><b>웹 연결</b>마스크 정보를 인터랙션에 적용</span></span
-              >
-              <span class="hero-feature__more">자세히 보기 →</span>
-            </span>
-          </a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -157,8 +162,8 @@
         </div>
       </section>
 
-      <section class="work section" id="work" aria-labelledby="work-title">
-        <div class="section-heading section-heading--work">
+      <section class="work section" aria-labelledby="work-title">
+        <div class="section-heading section-heading--work" id="work">
           <p class="section-number">02 / SELECTED WORK</p>
           <h2 class="sr-only" id="work-title">포트폴리오 프로젝트</h2>
         </div>
@@ -174,21 +179,8 @@
                     width="1440"
                     height="900"
                     loading="lazy" /></span
-                ><strong>브랜드·커머스 반응형 UI</strong
-                ><span>기기별 상품 그리드, 상품 상세·장바구니 흐름 · NONFICTION, ATELIER MOMENT</span></a
-              >
-            </li>
-            <li>
-              <a href="#project-comfy"
-                ><span class="cv-learn__img"
-                  ><img
-                    src="assets/comfyui.png"
-                    alt=""
-                    width="1440"
-                    height="900"
-                    loading="lazy" /></span
-                ><strong>AI 비주얼 파이프라인 &amp; 실무 도구</strong
-                ><span>ComfyUI 에셋 연결, 브라우저 규격 자동 변환 툴 · COMFYUI × FITLUNA, 채널컷</span></a
+                ><strong>화면 크기에 맞춘 퍼블리싱</strong
+                ><span>PC 4열 · 태블릿 3열 · 모바일 2열 상품 그리드</span></a
               >
             </li>
             <li>
@@ -200,8 +192,21 @@
                     width="1440"
                     height="900"
                     loading="lazy" /></span
-                ><strong>인터랙션 &amp; 검색 노출(SEO) 검증</strong
-                ><span>SVG&nbsp;· GSAP 모션, 다국어 구조화 데이터&nbsp;· 검색 색인 확인&nbsp;· FOLD, FITLUNA SEO</span></a
+                ><strong>움직임이 있는 화면</strong
+                ><span>SVG 제품 그래픽, 접기·펼치기, 스크롤 애니메이션</span></a
+              >
+            </li>
+            <li>
+              <a href="#project-comfy"
+                ><span class="cv-learn__img"
+                  ><img
+                    src="assets/comfyui.png"
+                    alt=""
+                    width="1440"
+                    height="900"
+                    loading="lazy" /></span
+                ><strong>AI 이미지와 웹 기능 연결</strong
+                ><span>ComfyUI 반복 실행 · 마스크 · 상품 인터랙션</span></a
               >
             </li>
           </ul>
