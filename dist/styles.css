@@ -1126,6 +1126,21 @@ ul {
   margin-top: 14px;
 }
 
+.project-grid .project-footer {
+  align-self: flex-start;
+}
+
+.project-grid .project-footer .project-link {
+  display: inline-flex;
+}
+
+.project-grid .project-caption {
+  margin: 6px 0 0;
+  color: #6f6a82;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
 /* 구현 과정과 역할 펼치기 */
 .project-more {
   margin-top: 14px;
