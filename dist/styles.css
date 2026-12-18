@@ -826,6 +826,10 @@ ul {
     justify-content: center;
   }
 
+  .project-footer--links {
+    width: 100%;
+  }
+
   .skill-list {
     grid-template-columns: 1fr;
   }
