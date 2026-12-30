@@ -234,10 +234,11 @@ summary:focus-visible {
   font-weight: 500;
 }
 
-/* 첫 화면 7개 작업 미리보기 띠 */
+/* 첫 화면 9개 작업 미리보기 띠: 폭이 좁으면 가로로 넘겨 봄 */
 .work-strips {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(9, minmax(118px, 1fr));
+  overflow-x: auto;
   gap: 14px;
   width: 100%;
   max-width: 1360px;
@@ -296,6 +297,8 @@ summary:focus-visible {
 .work-strips li:nth-child(5) img { animation-delay: 0.2s; }
 .work-strips li:nth-child(6) img { animation-delay: 0.25s; }
 .work-strips li:nth-child(7) img { animation-delay: 0.3s; }
+.work-strips li:nth-child(8) img { animation-delay: 0.35s; }
+.work-strips li:nth-child(9) img { animation-delay: 0.4s; }
 
 /* 작업 목록 헤더와 필터 */
 .work-head {
@@ -739,7 +742,7 @@ summary:focus-visible {
   }
 
   .work-strips {
-    grid-template-columns: repeat(7, 176px);
+    grid-template-columns: repeat(9, 176px);
     padding: 8px 28px;
     scroll-padding-left: 28px;
     overflow-x: auto;
@@ -820,7 +823,7 @@ summary:focus-visible {
   }
 
   .work-strips {
-    grid-template-columns: repeat(7, 148px);
+    grid-template-columns: repeat(9, 148px);
     gap: 12px;
     padding: 8px 20px;
     scroll-padding-left: 20px;

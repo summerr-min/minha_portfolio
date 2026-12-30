@@ -12,6 +12,8 @@
 | [ATELIER MOMENT](https://summerr-min.github.io/cafe_portfolio/) | 로스터리 카페 원페이지 사이트 |
 | [FOLD](https://summerr-min.github.io/fold_funding/) | 접이식 텀블러 펀딩 페이지 |
 | [NONFICTION UI](https://summerr-min.github.io/nonfiction_portfolio/) | 반응형 쇼핑몰과 장바구니 (비상업적 클론 코딩) |
+| [ONDOT](https://summerr-min.github.io/ondot/) | 예약·알림톡 서비스 웹사이트 |
+| [MORNING PRESS](https://summerr-min.github.io/morning_press/) | 웰니스 음료 브랜드 런칭 패키지 |
 | [COMFYUI × FITLUNA](https://summerr-min.github.io/comfyui_product_page/) | 생성형 AI 사진으로 만든 상품 페이지 |
 | [채널컷 스튜디오](https://summerr-min.github.io/channelcut_studio/) | 쇼핑몰 배너 제작 도구 |
 | [FITLUNA 한·영 상품 페이지](https://summerr-min.github.io/fitluna_seo/portfolio.html) | SEO, 다국어 |
