@@ -1,3 +1,33 @@
+// 첫 화면 작업 미리보기 슬라이드
+const workStrips = document.querySelector(".work-strips");
+const prevArrow = document.querySelector(".strip-arrow--prev");
+const nextArrow = document.querySelector(".strip-arrow--next");
+
+// 한 번 누르면 보이는 폭의 80%만큼 이동
+function moveStrips(direction) {
+  workStrips.scrollBy({ left: direction * workStrips.clientWidth * 0.8 });
+}
+
+// 맨 앞과 맨 끝에서는 해당 화살표를 숨김
+function updateArrows() {
+  const maxScroll = workStrips.scrollWidth - workStrips.clientWidth;
+  prevArrow.setAttribute("aria-disabled", String(workStrips.scrollLeft <= 1));
+  nextArrow.setAttribute("aria-disabled", String(workStrips.scrollLeft >= maxScroll - 1));
+}
+
+prevArrow.addEventListener("click", function () {
+  moveStrips(-1);
+});
+nextArrow.addEventListener("click", function () {
+  moveStrips(1);
+});
+workStrips.addEventListener("scroll", updateArrows);
+window.addEventListener("resize", updateArrows);
+
+prevArrow.hidden = false;
+nextArrow.hidden = false;
+updateArrows();
+
 // 작업 분야별 필터 기능
 const projectGrid = document.querySelector(".project-grid");
 const projectCards = document.querySelectorAll(".project-card");

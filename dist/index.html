@@ -61,12 +61,30 @@
         </div>
 
         <!-- 작업 바로가기 띠: 클릭 시 아래 상세 카드로 이동 -->
-        <ul class="work-strips" aria-label="작업 바로가기">
+        <div class="strip-slider">
+        <button type="button" class="strip-arrow strip-arrow--prev" aria-controls="work-strips" aria-label="이전 작업 보기" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <ul class="work-strips" id="work-strips" aria-label="작업 바로가기">
           <li>
             <a href="#project-fitluna-store">
               <img src="assets/fitluna-store-mobile.webp" alt="" width="600" height="1298" fetchpriority="high" />
               <strong>FITLUNA STORE</strong>
               <span>카페24 쇼핑몰</span>
+            </a>
+          </li>
+          <li>
+            <a href="#project-morning-press">
+              <img src="assets/morning-press-mobile.webp" alt="" width="600" height="1298" />
+              <strong>MORNING PRESS</strong>
+              <span>브랜드 런칭</span>
+            </a>
+          </li>
+          <li>
+            <a href="#project-ondot">
+              <img src="assets/ondot-mobile.webp" alt="" width="600" height="1298" />
+              <strong>ONDOT</strong>
+              <span>예약 서비스 사이트</span>
             </a>
           </li>
           <li>
@@ -91,20 +109,6 @@
             </a>
           </li>
           <li>
-            <a href="#project-ondot">
-              <img src="assets/ondot-mobile.webp" alt="" width="600" height="1298" />
-              <strong>ONDOT</strong>
-              <span>예약 서비스 사이트</span>
-            </a>
-          </li>
-          <li>
-            <a href="#project-morning-press">
-              <img src="assets/morning-press-mobile.webp" alt="" width="600" height="1298" />
-              <strong>MORNING PRESS</strong>
-              <span>브랜드 런칭</span>
-            </a>
-          </li>
-          <li>
             <a href="#project-comfy">
               <img src="assets/comfyui-mobile.webp" alt="" width="600" height="1298" />
               <strong>COMFYUI × FITLUNA</strong>
@@ -126,6 +130,10 @@
             </a>
           </li>
         </ul>
+        <button type="button" class="strip-arrow strip-arrow--next" aria-controls="work-strips" aria-label="다음 작업 보기" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
+        </div>
       </section>
 
       <section class="work section container" id="work" aria-labelledby="work-title">
@@ -175,7 +183,73 @@
                 <div class="project-more__body">
                   <p>상단 띠배너나 메인 배너를 누르면 기획전으로 넘어갑니다.</p>
                   <p>메인의 베스트셀러에는 카페24 상품 진열 모듈을 썼습니다. 할인율은 소비자가와 판매가로 자동 계산돼 나옵니다.</p>
-                  <p class="project-tools">사용한 것: 카페24 스마트디자인, HTML, CSS, JavaScript</p>
+                  <p class="project-tools">기술 스택: 카페24 스마트디자인, HTML, CSS, JavaScript</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- MORNING PRESS -->
+          <article class="project-card project-card--small" id="project-morning-press" data-category="responsive">
+            <a class="project-visual" href="https://summerr-min.github.io/morning_press/" target="_blank" rel="noopener" aria-label="MORNING PRESS 새 탭에서 보기">
+              <img src="assets/morning-press.webp" alt="레몬진저 샷 상자 사진과 구성 선택이 보이는 MORNING PRESS 상품 상세 PC 화면" width="1100" height="1000" loading="lazy" decoding="async" />
+            </a>
+            <div class="project-info">
+              <div class="project-intro">
+                <h3>MORNING PRESS</h3>
+                <p class="project-kind">웰니스 음료 브랜드 런칭 패키지</p>
+                <p class="project-description">가상 브랜드의 상품 상세 페이지, 브랜드 가이드, SNS 광고 4종을 한 페이지의 탭으로 나눠 담았습니다.</p>
+              </div>
+              <div class="project-side">
+                <dl class="project-role">
+                  <div>
+                    <dt>직접 한 일</dt>
+                    <dd>사진 색감과 디테일을 리터칭하고 광고 타이포와 반응형 CSS를 다듬었습니다. 접근성·시맨틱 검수와 배포도 했습니다.</dd>
+                  </div>
+                  <div>
+                    <dt>AI로 한 일</dt>
+                    <dd>기획·문구 초안과 원천 이미지는 Gemini로, HTML·CSS·JavaScript 초안은 Claude Code로 만들었습니다.</dd>
+                  </div>
+                </dl>
+                <div class="project-footer">
+                  <a class="project-link" href="https://summerr-min.github.io/morning_press/" target="_blank" rel="noopener" aria-label="MORNING PRESS 사이트 보기 (새 탭)">사이트 보기</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ONDOT -->
+          <article class="project-card project-card--large" id="project-ondot" data-category="responsive">
+            <a class="project-visual" href="https://summerr-min.github.io/ondot/" target="_blank" rel="noopener" aria-label="ONDOT 새 탭에서 보기">
+              <img src="assets/ondot.webp" alt="예약 전화와 빈자리를 온닷으로 정리하라는 ONDOT 메인 PC 화면" width="1600" height="1000" loading="lazy" decoding="async" />
+            </a>
+            <div class="project-info">
+              <div class="project-intro">
+                <h3>ONDOT</h3>
+                <p class="project-kind">예약·알림톡 서비스 웹사이트</p>
+                <p class="project-description">미용실, 공방, 필라테스처럼 예약제로 운영하는 작은 매장용 서비스를 소개하는 5개 페이지입니다. 가상의 브랜드이며 요금 계산기, 고객지원 검색, 상담 신청 폼이 있습니다.</p>
+              </div>
+              <div class="project-side">
+                <dl class="project-role">
+                  <div>
+                    <dt>직접 한 일</dt>
+                    <dd>코드를 검토하고 주석을 정리해 GitHub Pages로 배포했습니다.</dd>
+                  </div>
+                  <div>
+                    <dt>AI로 한 일</dt>
+                    <dd>서비스 기획·문구 초안과 공간 사진은 Gemini로, HTML·CSS·JavaScript 초안은 Claude Code로 만들었습니다.</dd>
+                  </div>
+                </dl>
+                <div class="project-footer">
+                  <a class="project-link" href="https://summerr-min.github.io/ondot/" target="_blank" rel="noopener" aria-label="ONDOT 사이트 보기 (새 탭)">사이트 보기</a>
+                </div>
+              </div>
+              <details class="project-more">
+                <summary>더 보기</summary>
+                <div class="project-more__body">
+                  <p>요금 계산기는 예약 1건에 알림톡 2건으로 계산하고, 두 플랜의 총액을 비교해 저렴한 쪽을 추천합니다.</p>
+                  <p>상담 신청 폼은 잘못 입력하면 첫 번째 오류 칸으로 이동합니다. 서버가 없는 시연용이라 입력한 내용은 전송되지 않습니다.</p>
+                  <p class="project-tools">기술 스택: HTML, CSS, JavaScript, jQuery</p>
                 </div>
               </details>
             </div>
@@ -239,7 +313,7 @@
                   <p>접기 버튼이나 색상을 누르면 텀블러 그림도 같이 바뀝니다. 테마 전환과 스크롤 진행률은 JavaScript로 만들었고, CSS는 역할별로 나눠 뒀습니다.</p>
                   <p>접히는 움직임에는 GSAP와 ScrollTrigger를 썼습니다. 라이브러리를 못 불러와도 내용은 보이고 기본 조작도 됩니다.</p>
                   <p>320px, 768px, 1440px 화면에서 확인하면서 모바일 내비게이션과 제품 단계 선택 버튼을 추가했습니다. 키보드로 조작할 수 있고, 색상과 접힘, 펀딩 상태는 스크린리더가 읽습니다. 모션 줄이기 설정도 따릅니다.</p>
-                  <p class="project-tools">사용한 것: HTML, CSS, JavaScript, SVG, GSAP</p>
+                  <p class="project-tools">기술 스택: HTML, CSS, JavaScript, SVG, GSAP</p>
                 </div>
               </details>
             </div>
@@ -280,75 +354,9 @@
                   <p>상품 6개의 정보는 JavaScript 데이터로 모아 뒀습니다. 상세 페이지는 하나이고, 고른 상품에 따라 옵션과 향 노트, 스토리, 추천 상품이 바뀝니다. 옵션이나 수량을 바꾸면 가격도 바뀝니다. 모바일에서는 구매 버튼이 화면 아래에 있습니다.</p>
                   <p>장바구니는 메인과 상세가 같이 씁니다. localStorage에 저장해서 새로고침하거나 페이지를 옮겨도 담은 상품이 그대로 있습니다. 수량을 바꾸거나 상품을 지우면 합계가 다시 계산됩니다.</p>
                   <p>모바일 메뉴와 키보드 포커스는 AI로 점검하면서 고쳤습니다. 장바구니와 선택 상태에는 ARIA를 넣었습니다.</p>
-                  <p class="project-tools">사용한 것: HTML, CSS, JavaScript, Swiper</p>
+                  <p class="project-tools">기술 스택: HTML, CSS, JavaScript, Swiper</p>
                 </div>
               </details>
-            </div>
-          </article>
-
-          <!-- ONDOT -->
-          <article class="project-card project-card--large" id="project-ondot" data-category="responsive">
-            <a class="project-visual" href="https://summerr-min.github.io/ondot/" target="_blank" rel="noopener" aria-label="ONDOT 새 탭에서 보기">
-              <img src="assets/ondot.webp" alt="예약 전화와 빈자리를 온닷으로 정리하라는 ONDOT 메인 PC 화면" width="1600" height="1000" loading="lazy" decoding="async" />
-            </a>
-            <div class="project-info">
-              <div class="project-intro">
-                <h3>ONDOT</h3>
-                <p class="project-kind">예약·알림톡 서비스 웹사이트</p>
-                <p class="project-description">미용실, 공방, 필라테스처럼 예약제로 운영하는 작은 매장용 서비스를 소개하는 5개 페이지입니다. 가상의 브랜드이며 요금 계산기, 고객지원 검색, 상담 신청 폼이 있습니다.</p>
-              </div>
-              <div class="project-side">
-                <dl class="project-role">
-                  <div>
-                    <dt>직접 한 일</dt>
-                    <dd>코드를 검토하고 주석을 정리해 GitHub Pages로 배포했습니다.</dd>
-                  </div>
-                  <div>
-                    <dt>AI로 한 일</dt>
-                    <dd>서비스 기획·문구 초안과 공간 사진은 Gemini로, HTML·CSS·JavaScript 초안은 Claude Code로 만들었습니다.</dd>
-                  </div>
-                </dl>
-                <div class="project-footer">
-                  <a class="project-link" href="https://summerr-min.github.io/ondot/" target="_blank" rel="noopener" aria-label="ONDOT 사이트 보기 (새 탭)">사이트 보기</a>
-                </div>
-              </div>
-              <details class="project-more">
-                <summary>더 보기</summary>
-                <div class="project-more__body">
-                  <p>요금 계산기는 예약 1건에 알림톡 2건으로 계산하고, 두 플랜의 총액을 비교해 저렴한 쪽을 추천합니다.</p>
-                  <p>상담 신청 폼은 잘못 입력하면 첫 번째 오류 칸으로 이동합니다. 서버가 없는 시연용이라 입력한 내용은 전송되지 않습니다.</p>
-                  <p class="project-tools">사용한 것: HTML, CSS, JavaScript, jQuery</p>
-                </div>
-              </details>
-            </div>
-          </article>
-
-          <!-- MORNING PRESS -->
-          <article class="project-card project-card--small" id="project-morning-press" data-category="responsive">
-            <a class="project-visual" href="https://summerr-min.github.io/morning_press/" target="_blank" rel="noopener" aria-label="MORNING PRESS 새 탭에서 보기">
-              <img src="assets/morning-press.webp" alt="레몬진저 샷 상자 사진과 구성 선택이 보이는 MORNING PRESS 상품 상세               PC 화면" width="1100" height="1000" loading="lazy" decoding="async" />
-            </a>
-            <div class="project-info">
-              <div class="project-intro">
-                <h3>MORNING PRESS</h3>
-                <p class="project-kind">웰니스 음료 브랜드 런칭 패키지</p>
-                <p class="project-description">가상 브랜드의 상품 상세 페이지, 브랜드 가이드, SNS 광고 4종을 한 페이지의 탭으로 나눠 담았습니다.</p>
-              </div>
-              <div class="project-side">
-                <dl class="project-role">
-                  <div>
-                    <dt>직접 한 일</dt>
-                    <dd>사진 색감과 디테일을 리터칭하고 광고 타이포와 반응형 CSS를 다듬었습니다. 접근성·시맨틱 검수와 배포도 했습니다.</dd>
-                  </div>
-                  <div>
-                    <dt>AI로 한 일</dt>
-                    <dd>기획·문구 초안과 원천 이미지는 Gemini로, HTML·CSS·JavaScript 초안은 Claude Code로 만들었습니다.</dd>
-                  </div>
-                </dl>
-                <div class="project-footer">
-                  <a class="project-link" href="https://summerr-min.github.io/morning_press/" target="_blank" rel="noopener" aria-label="MORNING PRESS 사이트 보기 (새 탭)">사이트 보기</a>
-                </div>
-              </div>
             </div>
           </article>
 
@@ -384,7 +392,7 @@
                   <p>ComfyUI는 무료로 공개된 템플릿에 이미지와 설정값을 넣어 썼습니다. 유료 크레딧 제한이 없어서 값을 바꿔 가며 다시 돌렸고, 그때 쓴 조건은 적어 뒀습니다.</p>
                   <p>옷 영역 마스크와 깊이 지도로 효과가 들어갈 자리를 나눴습니다. 상품 페이지에는 입체 배너, 색상 옵션, 상품 이미지 전환, 라인아트 사이즈 비교가 있습니다.</p>
                   <p>입체 배너 움직임과 SVG 마스크·필터, 자동 미리보기, 사이즈 비교 JavaScript는 채팅형 AI로 배우면서 만들었습니다. 코드 정리와 반응형, 접근성 검토에도 AI를 썼습니다.</p>
-                  <p class="project-tools">사용한 것: ComfyUI, HTML, CSS, JavaScript, SVG</p>
+                  <p class="project-tools">기술 스택: ComfyUI, HTML, CSS, JavaScript, SVG</p>
                 </div>
               </details>
             </div>
@@ -420,7 +428,7 @@
                 <div class="project-more__body">
                   <p>배너에 거는 상품 링크 영역은 이미지 비율로 잡았습니다. 배너가 작아져도 링크가 같은 상품 위에 있습니다.</p>
                   <p>배너 3종을 비교한 뒤 ZIP으로 저장할 수 있습니다.</p>
-                  <p class="project-tools">사용한 것: HTML, CSS, JavaScript, Canvas API, Web Worker, JSZip</p>
+                  <p class="project-tools">기술 스택: HTML, CSS, JavaScript, Canvas API, Web Worker, JSZip</p>
                 </div>
               </details>
             </div>

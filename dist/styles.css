@@ -234,16 +234,75 @@ summary:focus-visible {
   font-weight: 500;
 }
 
-/* 첫 화면 9개 작업 미리보기 띠: 폭이 좁으면 가로로 넘겨 봄 */
-.work-strips {
-  display: grid;
-  grid-template-columns: repeat(9, minmax(118px, 1fr));
-  overflow-x: auto;
-  gap: 14px;
+/* 첫 화면 작업 미리보기 슬라이드: 화살표나 손가락으로 가로로 넘겨 봄 */
+.strip-slider {
+  --strip-width: 220px;
+  position: relative;
   width: 100%;
   max-width: 1360px;
   margin: 0 auto;
-  padding: 0 40px;
+}
+
+.work-strips {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: var(--strip-width);
+  gap: 20px;
+  overflow-x: auto;
+  padding: 8px 40px;
+  scroll-padding: 0 40px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.work-strips li {
+  scroll-snap-align: start;
+}
+
+/* 화살표는 이미지(9:16) 세로 가운데에 배치 */
+.strip-arrow {
+  position: absolute;
+  top: calc(8px + var(--strip-width) * 8 / 9 - 24px);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.strip-arrow--prev {
+  left: 16px;
+}
+
+.strip-arrow--next {
+  right: 16px;
+}
+
+.strip-arrow[aria-disabled="true"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.strip-arrow[aria-disabled="true"]:focus-visible {
+  opacity: 0.4;
+}
+
+.strip-arrow svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .work-strips a {
@@ -741,16 +800,13 @@ summary:focus-visible {
     padding: 48px 28px 36px;
   }
 
-  .work-strips {
-    grid-template-columns: repeat(9, 176px);
-    padding: 8px 28px;
-    scroll-padding-left: 28px;
-    overflow-x: auto;
-    scroll-snap-type: x proximity;
+  .strip-slider {
+    --strip-width: 200px;
   }
 
-  .work-strips li {
-    scroll-snap-align: start;
+  .work-strips {
+    padding: 8px 28px;
+    scroll-padding: 0 28px;
   }
 
   .project-grid {
@@ -822,11 +878,22 @@ summary:focus-visible {
     display: none;
   }
 
+  .strip-slider {
+    --strip-width: 180px;
+  }
+
   .work-strips {
-    grid-template-columns: repeat(9, 148px);
     gap: 12px;
     padding: 8px 20px;
-    scroll-padding-left: 20px;
+    scroll-padding: 0 20px;
+  }
+
+  .strip-arrow--prev {
+    left: 8px;
+  }
+
+  .strip-arrow--next {
+    right: 8px;
   }
 
   .project-grid {
@@ -923,6 +990,10 @@ summary:focus-visible {
     padding-right: 16px;
   }
 
+  .work-strips {
+    scroll-padding: 0 16px;
+  }
+
   .footer-inner {
     padding-left: 16px;
     padding-right: 16px;
@@ -949,7 +1020,8 @@ summary:focus-visible {
 
 /* 움직임 줄이기 설정 대응 */
 @media (prefers-reduced-motion: reduce) {
-  html {
+  html,
+  .work-strips {
     scroll-behavior: auto;
   }
 
