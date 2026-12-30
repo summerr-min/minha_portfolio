@@ -1,85 +1,58 @@
-// 모바일 메뉴
-const menuButton = document.querySelector(".menu-toggle");
-const menu = document.querySelector(".site-nav");
-
-function setMenuOpen(isOpen) {
-  menuButton.setAttribute("aria-expanded", String(isOpen));
-  menuButton.setAttribute("aria-label", isOpen ? "메뉴 닫기" : "메뉴 열기");
-  menu.classList.toggle("is-open", isOpen);
-  document.body.classList.toggle("menu-open", isOpen);
-}
-
-menuButton.addEventListener("click", () => {
-  setMenuOpen(!menu.classList.contains("is-open"));
-});
-
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && menu.classList.contains("is-open")) {
-    setMenuOpen(false);
-    menuButton.focus();
-  }
-});
-
-window.addEventListener("resize", () => {
-  if (window.innerWidth > 860 && menu.classList.contains("is-open")) {
-    setMenuOpen(false);
-  }
-});
-
-for (const link of menu.querySelectorAll("a")) {
-  link.addEventListener("click", () => setMenuOpen(false));
-}
-
-// 프로젝트 카테고리
+// 작업 분야별 필터 기능
+const projectGrid = document.querySelector(".project-grid");
+const projectCards = document.querySelectorAll(".project-card");
 const filterButtons = document.querySelectorAll(".work-filter button");
-const projectCards = Array.from(
-  document.querySelectorAll(".project-grid .project-card"),
-);
 const filterStatus = document.querySelector(".filter-status");
-const projectTotals = document.querySelectorAll("[data-project-total]");
-const projectTotal = String(projectCards.length);
-
-for (const total of projectTotals) {
-  total.textContent = total.hasAttribute("data-project-total-padded")
-    ? projectTotal.padStart(2, "0")
-    : projectTotal;
-}
 
 function showProjects(category) {
-  let count = 0;
+  let visibleCount = 0;
 
-  for (const button of filterButtons) {
-    button.setAttribute(
-      "aria-pressed",
-      String(button.dataset.category === category),
-    );
-  }
-
-  for (const card of projectCards) {
-    card.hidden = category !== "all" && card.dataset.category !== category;
-    if (!card.hidden) count += 1;
-  }
-
-  filterStatus.textContent = `${count}개 작업을 표시합니다.`;
-}
-
-for (const button of filterButtons) {
-  const category = button.dataset.category;
-  const count =
-    category === "all"
-      ? projectCards.length
-      : projectCards.filter((card) => card.dataset.category === category).length;
-  button.querySelector("span").textContent = String(count);
-  button.addEventListener("click", () => showProjects(category));
-}
-
-// 필터로 숨은 프로젝트의 링크를 누르면 전체 목록으로 복귀
-const projectLinks = document.querySelectorAll('a[href^="#project-"]');
-
-for (const link of projectLinks) {
-  link.addEventListener("click", () => {
-    const projectId = link.hash.slice(1);
-    const card = document.getElementById(projectId);
-    if (card && card.hidden) showProjects("all");
+  filterButtons.forEach(function (button) {
+    const isSelected = button.dataset.category === category;
+    button.setAttribute("aria-pressed", String(isSelected));
   });
+
+  projectCards.forEach(function (card) {
+    const isMatch = category === "all" || card.dataset.category === category;
+    card.hidden = !isMatch;
+    if (isMatch) {
+      visibleCount += 1;
+    }
+  });
+
+  projectGrid.classList.toggle("is-filtered", category !== "all");
+  filterStatus.textContent = visibleCount + "개 작업을 표시합니다.";
 }
+
+// 각 필터 버튼에 작업 개수를 표시하고 클릭 이벤트 연결
+filterButtons.forEach(function (button) {
+  const category = button.dataset.category;
+  let matchCount = 0;
+
+  projectCards.forEach(function (card) {
+    if (category === "all" || card.dataset.category === category) {
+      matchCount += 1;
+    }
+  });
+
+  button.querySelector("span").textContent = String(matchCount);
+  button.addEventListener("click", function () {
+    showProjects(category);
+  });
+});
+
+// 전체 작업 개수 표시
+document.querySelectorAll("[data-project-total]").forEach(function (el) {
+  el.textContent = String(projectCards.length);
+});
+
+// 필터로 숨겨진 작업의 바로가기 링크 클릭 시 전체 보기로 복원
+document.querySelectorAll('a[href^="#project-"]').forEach(function (link) {
+  link.addEventListener("click", function () {
+    const targetId = link.getAttribute("href").slice(1);
+    const targetCard = document.getElementById(targetId);
+    if (targetCard && targetCard.hidden) {
+      showProjects("all");
+    }
+  });
+});
